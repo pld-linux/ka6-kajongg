@@ -1,19 +1,19 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.13.0
 %define		qtver		6.8
 %define		kaname		kajongg
 Summary:	Mah Jongg for four players
 Summary(pl.UTF-8):	Mah Jongg dla 4 graczy
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	2f894de0a84d5222470bbb29b7973d82
+# Source0-md5:	e55093806848d39a5f0ffedb8140cd09
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel
